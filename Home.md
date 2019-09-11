@@ -2,6 +2,7 @@
 ***
 Group Meeting (Friday 2019/9/20)
 
+Wenxiu: 11:00-11:30
 Minghao: 11:30-12:00
 
 
