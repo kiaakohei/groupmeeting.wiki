@@ -12,6 +12,6 @@ Minghao: 11:30-12:00
 
 Time： 15:30-17:30 Friday 2019/9/20
 
-Haojie: Present a recent paper.
+Haojie: Present a recent paper on arXiv.
 
 Wenxiu: Report her research progress.
