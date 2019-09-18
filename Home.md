@@ -3,13 +3,13 @@
 Individual Meeting (Friday 2019/9/20)
 
 Haojie: 10:00-11:00
-
 Wenxiu: 11:00-11:30
 
 
 **Group meeting:**
 
 Time： 15:30-17:30 Friday
+
 
 ***2019/9/20***
 
