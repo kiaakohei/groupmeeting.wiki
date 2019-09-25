@@ -20,6 +20,7 @@ Time： 15:30-17:30 Friday
 
 Wenxiu: Present a paper: Dust formation in AGN winds. [arXiv:1909.10426](https://arxiv.org/abs/1909.10426)
 
+Kohei: Something new and interesting.
 
 **[2019/9/20]**
 
