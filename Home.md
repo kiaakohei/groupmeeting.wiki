@@ -12,6 +12,11 @@ Wenxiu: 11:00-11:30
 Time： 15:30-17:30 Friday
 
 
+**[2019/9/27]**
+
+Wenxiu: Present a paper: Dust formation in AGN winds. [arXiv:1909.10426](https://arxiv.org/abs/1909.10426)
+
+
 **[2019/9/20]**
 
 Haojie: Present a paper: The role of the H_{2} adiabatic index in the formation of the first stars. arXiv:1909.06269.
