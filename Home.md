@@ -22,6 +22,8 @@ Wenxiu: Present a paper: Dust formation in AGN winds. [arXiv:1909.10426](https:/
 
 Kohei: Something new and interesting.
 
+All: Discussion about what we will do this semester at this meeting. Reading ARA&A paper?
+
 **[2019/9/20]**
 
 Haojie: Present a paper: The role of the H_{2} adiabatic index in the formation of the first stars. arXiv:1909.06269.
