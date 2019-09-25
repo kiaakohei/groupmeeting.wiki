@@ -4,7 +4,7 @@ Individual Meeting (Friday 2019/9/25)
 
 Haojie:
 
-Wenxiu: 
+Wenxiu: 11:30-12:00
 
 Minghao: 
 
