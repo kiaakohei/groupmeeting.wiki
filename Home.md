@@ -1,10 +1,14 @@
 **Welcome to the group meeting agenda!**
 ***
-Individual Meeting (Friday 2019/9/20)
+Individual Meeting (Friday 2019/9/25)
 
-Haojie: 10:00-11:00
+Haojie:
 
-Wenxiu: 11:00-11:30
+Wenxiu: 
+
+Minghao: 
+
+Haoyu:
 
 
 **Group meeting:**
