@@ -15,7 +15,7 @@ Haoyu:
 
 Time： 15:30-17:30 Friday
 
-**[2019/9/27]**
+**[2019/10/18]**
 
 Minghao: ARAA paper, Sec 3.1
 
