@@ -6,7 +6,7 @@ Haojie:
 
 Minghao: 11:00-11:30
 
-Wenxiu:
+Wenxiu: 11:30-12:00
 
 Haoyu:
 
