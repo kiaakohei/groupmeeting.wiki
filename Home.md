@@ -1,6 +1,6 @@
 **Welcome to the group meeting agenda!**
 ***
-Individual Meeting (Friday 2019/10/18)
+Individual Meeting (Friday 2019/11/01)
 
 Haojie: 9:00-11:00
 
