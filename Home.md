@@ -2,7 +2,7 @@
 ***
 Individual Meeting (Friday 2019/10/18)
 
-Haojie: 
+Haojie: 9:00-11:00
 
 Minghao: 11:00-11:30
 
