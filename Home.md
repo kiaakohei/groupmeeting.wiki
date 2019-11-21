@@ -4,11 +4,11 @@ Individual Meeting (Friday 2019/11/22)
 
 Haojie:
 
-Minghao:
-
 Haoyu:
 
 Wenxiu: 11:00-11:30
+
+Minghao: 11:30-12:00
 
 
 **Group meeting:**
