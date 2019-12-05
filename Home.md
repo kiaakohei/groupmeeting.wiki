@@ -8,7 +8,7 @@ Haojie: 10:00-11:00
 
 Haoyu:
 
-Wenxiu:
+Wenxiu:11:00-11:30
 
 Minghao:
 
