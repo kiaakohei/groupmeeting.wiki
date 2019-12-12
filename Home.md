@@ -4,7 +4,7 @@ Individual Meeting (Friday 2019/12/13)
 
 Yu:
 
-Haojie:
+Haojie: 10:00-11:00
 
 Haoyu:
 
