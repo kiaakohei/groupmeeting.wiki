@@ -1,29 +1,18 @@
 **Welcome to the group meeting agenda!**
 ***
-Individual Meeting (Friday 2019/12/13)
+Individual Meeting (Friday 2019/12/20)
 
 Yu:
 
 Haojie: 
 
-Haoyu:
-
-Wenxiu:
-
-Minghao: 11:00-11:30
-
-
-Individual Meeting (Friday 2019/12/6)
-
-Yu:
-
-Haojie: 10:00-11:00
-
-Haoyu:
-
-Wenxiu:11:00-11:30
-
 Minghao:
+
+Haoyu:
+
+Wenxiu: 10:30-11:00
+
+
 
 
 **Group meeting:**
