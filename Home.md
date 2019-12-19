@@ -6,7 +6,7 @@ Yu:
 
 Haojie: 10:00-10:30
 
-Minghao:
+Minghao: 11:00-11:30
 
 Haoyu:
 
